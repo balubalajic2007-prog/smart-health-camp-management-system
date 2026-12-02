@@ -1,0 +1,6 @@
+{
+  "name": "Smart Community Health Hub",
+  "description": "An AI-Powered Community Healthcare & Smart Health Camp Management Platform connecting citizens, doctors, volunteers, and administrators.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
